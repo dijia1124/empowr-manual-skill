@@ -73,3 +73,30 @@ def test_checked_in_markdown_matches_manifests():
         for entry in manifest['files']:
             if entry.get('knowledge_base'):
                 assert installer.sha256(manifest_path.parent / entry['knowledge_base']) == entry['kb_sha256']
+
+
+def test_replacing_document_resets_review_and_keeps_other_module(tmp_path, monkeypatch):
+    import json
+    import package_collection as packager
+    monkeypatch.setattr(packager, 'ROOT', tmp_path)
+    root = tmp_path / 'collections' / 'technical'
+    (root / 'pdfs').mkdir(parents=True)
+    pdf = root / 'pdfs/chapter.pdf'
+    pdf.write_bytes(b'original')
+    other = tmp_path / 'collections/base/manifest.json'
+    other.parent.mkdir(parents=True)
+    other.write_text('{"unchanged": true}')
+    packager.package('technical', '0.1.0')
+    manifest_path = root / 'manifest.json'
+    manifest = json.loads(manifest_path.read_text())
+    manifest['files'][0]['review_status'] = 'verified'
+    manifest['files'][0]['notes'] = 'Original reviewed; replacement needs review.'
+    manifest_path.write_text(json.dumps(manifest))
+    pdf.write_bytes(b'replacement')
+    packager.package('technical', '0.1.1')
+    updated = json.loads(manifest_path.read_text())
+    assert updated['files'][0]['review_status'] == 'unreviewed'
+    assert updated['files'][0]['notes'] == manifest['files'][0]['notes']
+    assert updated['files'][0]['sha256'] == installer.sha256(pdf)
+    assert updated['archive']['tag'] == 'technical-v0.1.1'
+    assert other.read_text() == '{"unchanged": true}'
