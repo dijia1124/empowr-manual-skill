@@ -1,4 +1,4 @@
-# EmpowR Manual Skill
+# 影豹R维修手册 skill
 
 **简体中文** | [English](README.en.md)
 
