@@ -1,0 +1,897 @@
+{
+  "schema_version": 1,
+  "id": "technical",
+  "version": "0.1.0",
+  "title": "技术增页与动力总成",
+  "scope": "98 个 Markdown 章节；多种动力与供应商配置。",
+  "provenance": "用户本地收集的第三方维修手册；未独立验证真实性、完整性或授权。",
+  "archive": {
+    "tag": "technical-v0.1.0",
+    "name": "technical-pdfs-v0.1.0.zip",
+    "sha256": "1f5596030f8ab7d62ebd6cd6d5409f7fae0ead10c9376e239d449114e1e2cd95"
+  },
+  "files": [
+    {
+      "source": "pdfs/4B20J3发动机（上册）/1.0 目录.pdf",
+      "sha256": "4e5b972f79966dd7a8d348ea9e02133901ed11f978a92d1945ac7d9c095fcc63",
+      "size": 653387,
+      "review_status": "unreviewed",
+      "notes": "",
+      "knowledge_base": "kb/4B20J3发动机（上册）/1.0 目录.md",
+      "kb_sha256": "27c1fe408259fec55b5e4099a021394cad2875245708c33324ec1febfff4cc8b"
+    },
+    {
+      "source": "pdfs/4B20J3发动机（上册）/1.1 警告和注意事项.pdf",
+      "sha256": "9c3efb28b0fb7c2389f5f66243860d88779fe12b4ea3c40a8cff19d381a98f2b",
+      "size": 602348,
+      "review_status": "unreviewed",
+      "notes": "",
+      "knowledge_base": "kb/4B20J3发动机（上册）/1.1 警告和注意事项.md",
+      "kb_sha256": "5d7f8136a37ca7e689194abac828381414fa09f09a90475f7bae06ca19a35248"
+    },
+    {
+      "source": "pdfs/4B20J3发动机（上册）/1.10 发动机总成机构.pdf",
+      "sha256": "94fbb3b3af49ed212474e2d1529fb86e30ff436ce8b68c5ea5661f6448ff630a",
+      "size": 8968694,
+      "review_status": "unreviewed",
+      "notes": "",
+      "knowledge_base": "kb/4B20J3发动机（上册）/1.10 发动机总成机构.md",
+      "kb_sha256": "010abd88036e2f662669c83e8d029833947c8e3e327bd79664753aa0503c6569"
+    },
+    {
+      "source": "pdfs/4B20J3发动机（上册）/1.11 发动机悬置.pdf",
+      "sha256": "33f5bcf73ef9c788a522b6d6662aeb6bc107cc1e921e8149ec292c543791430a",
+      "size": 2624462,
+      "review_status": "unreviewed",
+      "notes": "",
+      "knowledge_base": "kb/4B20J3发动机（上册）/1.11 发动机悬置.md",
+      "kb_sha256": "a166a8bf7438a43e6a0c412956da6a25945dcc011503218b534af30ab1dca30e"
+    },
+    {
+      "source": "pdfs/4B20J3发动机（上册）/1.12 机械系统.pdf",
+      "sha256": "bec93bc13707f99379af9d6bba34a45e716c06989bd6005b7e31d3ab20274e24",
+      "size": 11163963,
+      "review_status": "unreviewed",
+      "notes": "",
+      "knowledge_base": "kb/4B20J3发动机（上册）/1.12 机械系统.md",
+      "kb_sha256": "eb37b9933b2af043fa3e3ce60389f8e336d9a4846f10ec3ca2349d821737b2bc"
+    },
+    {
+      "source": "pdfs/4B20J3发动机（上册）/1.13 润滑系统.pdf",
+      "sha256": "5a77e43d9e1c7a5e35b1672dd7a53118b491493c4f8ca706f0180d6146d37965",
+      "size": 3984506,
+      "review_status": "unreviewed",
+      "notes": "",
+      "knowledge_base": "kb/4B20J3发动机（上册）/1.13 润滑系统.md",
+      "kb_sha256": "ba30d6f901f853c47e4e3abf90650572b34b3f8d673a001505da886c2192ced6"
+    },
+    {
+      "source": "pdfs/4B20J3发动机（上册）/1.14 启动和充电系统.pdf",
+      "sha256": "f83e4515d49cd81a13f25a1c63dd7505f758c5892fc0e9a27177f546694650cf",
+      "size": 4399526,
+      "review_status": "unreviewed",
+      "notes": "",
+      "knowledge_base": "kb/4B20J3发动机（上册）/1.14 启动和充电系统.md",
+      "kb_sha256": "d3a6d33b17aa7f7b9d76872e618dfa0ac43a43953919848b526b60457e283aca"
+    },
+    {
+      "source": "pdfs/4B20J3发动机（上册）/1.2 检测.pdf",
+      "sha256": "57ae09572527425a2757f7a5d178806b32bd689dc533d512c3ce731956085d47",
+      "size": 2601491,
+      "review_status": "unreviewed",
+      "notes": "",
+      "knowledge_base": "kb/4B20J3发动机（上册）/1.2 检测.md",
+      "kb_sha256": "02b94efc88cb601abb78f03eb8bbdb026df4118fa291bc1b9fe271c19db1ce26"
+    },
+    {
+      "source": "pdfs/4B20J3发动机（上册）/1.3 燃油系统.pdf",
+      "sha256": "80e7f75968ce183c1d66a4d85265b32b4a12755144f708ced3fc53bbf7c6d33c",
+      "size": 4682923,
+      "review_status": "unreviewed",
+      "notes": "",
+      "knowledge_base": "kb/4B20J3发动机（上册）/1.3 燃油系统.md",
+      "kb_sha256": "97e298d47986e42a7f92bd3676baa178b8d1df8d0427dc6fbc1c07362b1c99ad"
+    },
+    {
+      "source": "pdfs/4B20J3发动机（上册）/1.4 辅助排放控制装置.pdf",
+      "sha256": "948e0ee14398b62677dd63079615c099dda7180d0ecab8d9f114e1022564eaa7",
+      "size": 4094182,
+      "review_status": "unreviewed",
+      "notes": "",
+      "knowledge_base": "kb/4B20J3发动机（上册）/1.4 辅助排放控制装置.md",
+      "kb_sha256": "4ef389daee8bac3b2be28db4fb14aacdd2bc499f25bd72c6b2437444fea9b592"
+    },
+    {
+      "source": "pdfs/4B20J3发动机（上册）/1.5 排气系统.pdf",
+      "sha256": "1d64ec90fcb06f7f9e4353b211e4cc9278a09252839453f1d19297ca274cd165",
+      "size": 4259031,
+      "review_status": "unreviewed",
+      "notes": "",
+      "knowledge_base": "kb/4B20J3发动机（上册）/1.5 排气系统.md",
+      "kb_sha256": "9aa984f32627ca0a11cadcf57701f2ed0d69e36a0e14babafecb8d0f7c9f2a29"
+    },
+    {
+      "source": "pdfs/4B20J3发动机（上册）/1.6 涡轮增压系统.pdf",
+      "sha256": "5f638def504845290f7e999f716184bccef431f77d201b743dd558c75f9d1c12",
+      "size": 6109388,
+      "review_status": "unreviewed",
+      "notes": "",
+      "knowledge_base": "kb/4B20J3发动机（上册）/1.6 涡轮增压系统.md",
+      "kb_sha256": "80531e84ef70c6cdf24419dfc2aaf29e86bca353ec5bb3910b2fdc2659b78e4d"
+    },
+    {
+      "source": "pdfs/4B20J3发动机（上册）/1.7 进气系统.pdf",
+      "sha256": "4a442834c9fc75078cae3e3d94566d5ee3e93c69a09710fbe7796a3ab60ebc72",
+      "size": 17007471,
+      "review_status": "unreviewed",
+      "notes": "",
+      "knowledge_base": "kb/4B20J3发动机（上册）/1.7 进气系统.md",
+      "kb_sha256": "bf056be26929e27384ea29e5457684dc1628d0de3280d23fbe27517e27603290"
+    },
+    {
+      "source": "pdfs/4B20J3发动机（上册）/1.8 点火系统.pdf",
+      "sha256": "9a643896c5a07838930fa82ed74bf21083a5118e278f7d8d981312d10f8ab1f0",
+      "size": 11758551,
+      "review_status": "unreviewed",
+      "notes": "",
+      "knowledge_base": "kb/4B20J3发动机（上册）/1.8 点火系统.md",
+      "kb_sha256": "aac6473c4dcd4cf44ad3b91c7818762b2511ce6d2584c37a3913bc9e682827db"
+    },
+    {
+      "source": "pdfs/4B20J3发动机（上册）/1.9 冷却系统.pdf",
+      "sha256": "ee51f9a5108cca87912ea63de8a372e7c8f9262d1bed03e787378054163fca8a",
+      "size": 6303381,
+      "review_status": "unreviewed",
+      "notes": "",
+      "knowledge_base": "kb/4B20J3发动机（上册）/1.9 冷却系统.md",
+      "kb_sha256": "616155474ca9035220fed57b9bd53c98ec23723efac1d93867c933fca5dad1b6"
+    },
+    {
+      "source": "pdfs/4B20J3发动机（下册）/1.0 目录.pdf",
+      "sha256": "8159ad41d3322c97924fdae661edf42f00a8b26bb2e34b18effe9464b53bafd7",
+      "size": 520927,
+      "review_status": "unreviewed",
+      "notes": "",
+      "knowledge_base": "kb/4B20J3发动机（下册）/1.0 目录.md",
+      "kb_sha256": "455a36bf28c67585bdaff01bb76ee55c4270394403edd8e923b74cf8a32de1b1"
+    },
+    {
+      "source": "pdfs/4B20J3发动机（下册）/1.1 警告和注意事项.pdf",
+      "sha256": "26405d6683cd29b8edf694e2ba4e034bf11c06df3a53b6b51fb3d7a496b29cd7",
+      "size": 503991,
+      "review_status": "unreviewed",
+      "notes": "",
+      "knowledge_base": "kb/4B20J3发动机（下册）/1.1 警告和注意事项.md",
+      "kb_sha256": "f082471ab35ec8a49964ed150234893d7dac40bda4961b8e07a6f9200193f2fc"
+    },
+    {
+      "source": "pdfs/4B20J3发动机（下册）/1.2 控制系统.pdf",
+      "sha256": "46352efa8b523d4be7308843da9c7acb62f31cb5322b381bbe68a3b706630f94",
+      "size": 11990378,
+      "review_status": "unreviewed",
+      "notes": "",
+      "knowledge_base": "kb/4B20J3发动机（下册）/1.2 控制系统.md",
+      "kb_sha256": "5b57a3ef2c0327674b995e6be2cba9381a085731405d81f9ea1b97f427987b3b"
+    },
+    {
+      "source": "pdfs/8AT自动变速器/1.0 目录.pdf",
+      "sha256": "ce27e49fee155194e27667b70580981c448ca426ce15c475b34f75afffa208ce",
+      "size": 1183424,
+      "review_status": "unreviewed",
+      "notes": "",
+      "knowledge_base": "kb/8AT自动变速器/1.0 目录.md",
+      "kb_sha256": "a2e1d914df23608d140d12301220ebaf14ce8b32fe807f33e47d6c803e93216d"
+    },
+    {
+      "source": "pdfs/8AT自动变速器/1.1 警告和注意事项.pdf",
+      "sha256": "f435007ad712e498ee2b8053fd4ac6be140b4d48102b4ebebc8eb57784f9b9f8",
+      "size": 362935,
+      "review_status": "unreviewed",
+      "notes": "",
+      "knowledge_base": "kb/8AT自动变速器/1.1 警告和注意事项.md",
+      "kb_sha256": "8a04867567b2cec21fec5abb3fbc1e5f5637d6bad5b4250fbdf007bced7d9c6d"
+    },
+    {
+      "source": "pdfs/8AT自动变速器/1.2 自动变速器总成.pdf",
+      "sha256": "60c22e5167da4cd89934eb8d767acbc74b61205a92342ee8eb5fab91fdee1d09",
+      "size": 7119256,
+      "review_status": "unreviewed",
+      "notes": "",
+      "knowledge_base": "kb/8AT自动变速器/1.2 自动变速器总成.md",
+      "kb_sha256": "1ac67fd9496b8afc3898948c707194522366268dfdeba7ff6fdd36971b5041e1"
+    },
+    {
+      "source": "pdfs/8AT自动变速器/1.3 换挡机构装置.pdf",
+      "sha256": "d8a4a06ba36adbe2f75572ef7cc8e5c796a6503702b09ed8879f747e59d0d76b",
+      "size": 2697047,
+      "review_status": "unreviewed",
+      "notes": "",
+      "knowledge_base": "kb/8AT自动变速器/1.3 换挡机构装置.md",
+      "kb_sha256": "232e1b55f139cb5ae34ed983e049e2254f3687d35bb96be88a42a225a11fab75"
+    },
+    {
+      "source": "pdfs/技术增页（第一册）/1.0 目录.pdf",
+      "sha256": "d1cbccd333598e5f4d47363f23b688b562037e47a18fe63c065a55d53cc4d814",
+      "size": 465405,
+      "review_status": "unreviewed",
+      "notes": "",
+      "knowledge_base": "kb/技术增页（第一册）/1.0 目录.md",
+      "kb_sha256": "5d07ff298a27e1387721d86f2c2f72049d7330acae13325e6f4f388e06121c82"
+    },
+    {
+      "source": "pdfs/技术增页（第一册）/1.1 增页说明.pdf",
+      "sha256": "53d992b8860df23b1eeb4256e1040abf18a3f3f2185d8893022e74d87a51c85e",
+      "size": 603625,
+      "review_status": "unreviewed",
+      "notes": "",
+      "knowledge_base": "kb/技术增页（第一册）/1.1 增页说明.md",
+      "kb_sha256": "d928214723b873953e28179abd51004c8707b221e35c50c6416558de5ee1cda4"
+    },
+    {
+      "source": "pdfs/技术增页（第一册）/2.1 标识.pdf",
+      "sha256": "38e91c951c3e1026713f3ee0f943c8a03595d6bf5be6a12a0e9a54a2a627e103",
+      "size": 610492,
+      "review_status": "unreviewed",
+      "notes": "",
+      "knowledge_base": "kb/技术增页（第一册）/2.1 标识.md",
+      "kb_sha256": "366eb2997c99d2bc6b932debe1a55ee9a806193a9188ddd1bbde2ecc7231c761"
+    },
+    {
+      "source": "pdfs/技术增页（第一册）/2.2 规格.pdf",
+      "sha256": "a7ef59a41a2d9c312cf76ffcdc07b49830b308e7c774989470991f259d005de1",
+      "size": 594860,
+      "review_status": "unreviewed",
+      "notes": "",
+      "knowledge_base": "kb/技术增页（第一册）/2.2 规格.md",
+      "kb_sha256": "900c86ae598fb3689b656c58882bb17a5e1369a246af2298b94c967b261c0f6e"
+    },
+    {
+      "source": "pdfs/技术增页（第一册）/2.3 定期维护保养.pdf",
+      "sha256": "75761c364f0da674e5256450f1eaadd72aec848892580760abf5db3919c9bf70",
+      "size": 606699,
+      "review_status": "unreviewed",
+      "notes": "",
+      "knowledge_base": "kb/技术增页（第一册）/2.3 定期维护保养.md",
+      "kb_sha256": "d873b1266e372c9e548b0c84cb3d066e5b23b4c1245ed9833dba46cd71c9e0d3"
+    },
+    {
+      "source": "pdfs/技术增页（第一册）/2.4 维护保养.pdf",
+      "sha256": "abc289212b387aff0b0a27a94bfb4e8acca1fd214a73decb336b951caa70ec06",
+      "size": 3779816,
+      "review_status": "unreviewed",
+      "notes": "",
+      "knowledge_base": "kb/技术增页（第一册）/2.4 维护保养.md",
+      "kb_sha256": "0a5df3decc6a1d911f7fb73a17b09b96e9df8bae7d1b3171f0a869b574333091"
+    },
+    {
+      "source": "pdfs/技术增页（第一册）/2.5 车辆牵引.pdf",
+      "sha256": "6c5b5300dfd83baa296ac53e1113c365c0c2cdb48fc02250f11352a857110daf",
+      "size": 885368,
+      "review_status": "unreviewed",
+      "notes": "",
+      "knowledge_base": "kb/技术增页（第一册）/2.5 车辆牵引.md",
+      "kb_sha256": "5f0c87ad0c56c7c9243e0646eee6487531210a64bce304a7c1495be2b0d07e9f"
+    },
+    {
+      "source": "pdfs/技术增页（第一册）/2.6 专用工具和设备.pdf",
+      "sha256": "0abb18baf415b2c276a7ede0fa5f275012139a86e91f4ae1cc5b8445171e2782",
+      "size": 667190,
+      "review_status": "unreviewed",
+      "notes": "",
+      "knowledge_base": "kb/技术增页（第一册）/2.6 专用工具和设备.md",
+      "kb_sha256": "ee7baace90d9b33a93596e79c472901b195826bb41d343e2cb671eef10705ee8"
+    },
+    {
+      "source": "pdfs/技术增页（第一册）/3.1 控制系统.pdf",
+      "sha256": "b88d146b09a08d99e0e171bb040d326041a6afe0ce11125ae2e944b2bce81310",
+      "size": 6278816,
+      "review_status": "unreviewed",
+      "notes": "",
+      "knowledge_base": "kb/技术增页（第一册）/3.1 控制系统.md",
+      "kb_sha256": "048035847df96a12d2aad4b4386dcbdfa277b6a401e8b8e8427563f86ef21e8e"
+    },
+    {
+      "source": "pdfs/技术增页（第一册）/4.1 制冷系统.pdf",
+      "sha256": "2b156144112740b6526432c679efd7c48743fc44e92e900e67c792f94c9741ae",
+      "size": 4105960,
+      "review_status": "unreviewed",
+      "notes": "",
+      "knowledge_base": "kb/技术增页（第一册）/4.1 制冷系统.md",
+      "kb_sha256": "e67ff634668c2d7d8e3824aec3f85441e7020bfa980855d62376cd6ae05997ad"
+    },
+    {
+      "source": "pdfs/技术增页（第一册）/4.2 暖风系统.pdf",
+      "sha256": "0de4a1fb5b109c6c733b3d4f2e3d05fda26328d64929c6dbd0ecaba23fd1e466",
+      "size": 939498,
+      "review_status": "unreviewed",
+      "notes": "",
+      "knowledge_base": "kb/技术增页（第一册）/4.2 暖风系统.md",
+      "kb_sha256": "b6a82368d3b27bbdbe16e27d0cb2209e03cdf741e5e140856cdced937af23d7f"
+    },
+    {
+      "source": "pdfs/技术增页（第一册）/4.3 控制装置.pdf",
+      "sha256": "13f5c03bbf6df8c3154d0968d102236aefb80b3d94c7df3d32abe75eabc9ab94",
+      "size": 740730,
+      "review_status": "unreviewed",
+      "notes": "",
+      "knowledge_base": "kb/技术增页（第一册）/4.3 控制装置.md",
+      "kb_sha256": "5af879b04df4a1f9d4db3ae0450d1f15ac39e7c58e2f5328d5189e53a98a0b24"
+    },
+    {
+      "source": "pdfs/技术增页（第三册）/1.0 目录.pdf",
+      "sha256": "5dc4bedc199d5631033b727be21bbb781a1eb3e539f72eaa7d8a035b738302a6",
+      "size": 528471,
+      "review_status": "unreviewed",
+      "notes": "",
+      "knowledge_base": "kb/技术增页（第三册）/1.0 目录.md",
+      "kb_sha256": "0db2a943e6e9fc023a73b3cc5b11069ca6740f46d0d8851686fa236f5232be2d"
+    },
+    {
+      "source": "pdfs/技术增页（第三册）/1.1 增页说明.pdf",
+      "sha256": "89e42fd36ffb67ac0ee35984ded212ed1be374c266ea8e7e8ce0e168594d5846",
+      "size": 1308611,
+      "review_status": "unreviewed",
+      "notes": "",
+      "knowledge_base": "kb/技术增页（第三册）/1.1 增页说明.md",
+      "kb_sha256": "0d65d7a4c4f00e248b4cbed13489ca193246818c770fdd9260b98d9782cdfbcb"
+    },
+    {
+      "source": "pdfs/技术增页（第三册）/2.1 7WDCT变速器.pdf",
+      "sha256": "4698f5d81e9879a04a91bc376951bea9e24ba289e7338eef0b87130fc5d02f48",
+      "size": 16905482,
+      "review_status": "unreviewed",
+      "notes": "",
+      "knowledge_base": "kb/技术增页（第三册）/2.1 7WDCT变速器.md",
+      "kb_sha256": "a1472fbae714a0503b648eeab632a7336ea6f182e5351210ef09b7d834ea7b79"
+    },
+    {
+      "source": "pdfs/技术增页（第三册）/2.2 换挡杆模块.pdf",
+      "sha256": "e429ecb4081c19e2c4b9d256f31e5b5af9a896ac4961c5fb27237a29a12594e6",
+      "size": 910642,
+      "review_status": "unreviewed",
+      "notes": "",
+      "knowledge_base": "kb/技术增页（第三册）/2.2 换挡杆模块.md",
+      "kb_sha256": "c3ddac2953bf97d52f0f7ae5d7c543ca0b4dacd70b591fc82ea4675af39aa707"
+    },
+    {
+      "source": "pdfs/技术增页（第三册）/2.3 电子P挡执行器.pdf",
+      "sha256": "95636447f8b28f4c27399fb3fe938a8be10abc9e578d58e01e78445dd970216f",
+      "size": 7872356,
+      "review_status": "unreviewed",
+      "notes": "",
+      "knowledge_base": "kb/技术增页（第三册）/2.3 电子P挡执行器.md",
+      "kb_sha256": "b5879d99d7daadbce8bcb36809a2db97e67230ceb40c9ffb7cf98bbd5c209edb"
+    },
+    {
+      "source": "pdfs/技术增页（第三册）/3.1 车身前端.pdf",
+      "sha256": "4eac38ef4c05f9c8139c48b40f73cfc45191ae9218f954c5a3fd6e472edd2384",
+      "size": 1569612,
+      "review_status": "unreviewed",
+      "notes": "",
+      "knowledge_base": "kb/技术增页（第三册）/3.1 车身前端.md",
+      "kb_sha256": "7c71df579156818fa24d03fc20aac04df197e06cd9765727259fdb502924ae63"
+    },
+    {
+      "source": "pdfs/技术增页（第三册）/3.2 前保险杠.pdf",
+      "sha256": "429f2861931aca9f8da283d6551e8a6b577c60e118acf8f5ffd656844c00a52d",
+      "size": 1332347,
+      "review_status": "unreviewed",
+      "notes": "",
+      "knowledge_base": "kb/技术增页（第三册）/3.2 前保险杠.md",
+      "kb_sha256": "c8cedc942f99b480bb9330382f9368fc113fd7ed41e564a4714f8c880d0f1a8e"
+    },
+    {
+      "source": "pdfs/技术增页（第三册）/3.3 外饰.pdf",
+      "sha256": "c35c60eaa466b4fccd4036082f783a31bbcf6ae3c44171d492c58df83c68a0b4",
+      "size": 951629,
+      "review_status": "unreviewed",
+      "notes": "",
+      "knowledge_base": "kb/技术增页（第三册）/3.3 外饰.md",
+      "kb_sha256": "74ad1b0371937fa9995b211a01e5782fb89ab4a7f012321ec83939bb8c9d1982"
+    },
+    {
+      "source": "pdfs/技术增页（第三册）/3.4 内饰.pdf",
+      "sha256": "92a382cb134832132b93339a7824927dffd3365ac71fb1c27d7ed58d7cb7ff02",
+      "size": 767093,
+      "review_status": "unreviewed",
+      "notes": "",
+      "knowledge_base": "kb/技术增页（第三册）/3.4 内饰.md",
+      "kb_sha256": "65380a5a1566d3f724cf2b32b0ad8bbebf6392432a625d5f298b10d3344ce1e0"
+    },
+    {
+      "source": "pdfs/技术增页（第三册）/4.1 塑料面板信息及维修.pdf",
+      "sha256": "91507bed44f7a4add330ad52e315f45f3a564ef1264f9e6461795180f8771d70",
+      "size": 754751,
+      "review_status": "unreviewed",
+      "notes": "",
+      "knowledge_base": "kb/技术增页（第三册）/4.1 塑料面板信息及维修.md",
+      "kb_sha256": "0066cbb7ae794ec6a9611b129101a3753910be57f7e0a8e965edb17e1fc66108"
+    },
+    {
+      "source": "pdfs/技术增页（第三册）/4.2 车身修理.pdf",
+      "sha256": "ae3852c9d191d2baaace212c1572aa4886f7636e2dd6b8856ca23b9d23cc72bd",
+      "size": 6016509,
+      "review_status": "unreviewed",
+      "notes": "",
+      "knowledge_base": "kb/技术增页（第三册）/4.2 车身修理.md",
+      "kb_sha256": "e3602e84b2a2c53e887da3a1a0f33dc2abae9f5628309ca3a5bd3a2a0ada5f85"
+    },
+    {
+      "source": "pdfs/技术增页（第二册）/1.0 目录.pdf",
+      "sha256": "27199dd949e76fc8c1b960a7626d121fac52fd2c12326fbe2ca70f0a62292995",
+      "size": 517667,
+      "review_status": "unreviewed",
+      "notes": "",
+      "knowledge_base": "kb/技术增页（第二册）/1.0 目录.md",
+      "kb_sha256": "01d2eaae29e6539e05bb38227730746316ce5b340cc99a4dd556e12ed080876e"
+    },
+    {
+      "source": "pdfs/技术增页（第二册）/1.1 增页说明.pdf",
+      "sha256": "c48d984c3b79d641a56d22e70958309a8c9ca6b7d07728c3f4145e7558693f1c",
+      "size": 1004784,
+      "review_status": "unreviewed",
+      "notes": "",
+      "knowledge_base": "kb/技术增页（第二册）/1.1 增页说明.md",
+      "kb_sha256": "0e30e0e115a9341140858b0ab5f2dd514c8ec51d76502b9ef7b5017abc94af39"
+    },
+    {
+      "source": "pdfs/技术增页（第二册）/2.1 控制系统.pdf",
+      "sha256": "c790574e6e2fdd2a7195a28db74a09503075ae5ebeb607c4bcdcca764ddd2871",
+      "size": 9629212,
+      "review_status": "unreviewed",
+      "notes": "",
+      "knowledge_base": "kb/技术增页（第二册）/2.1 控制系统.md",
+      "kb_sha256": "74281165590d46702b8fe82b0d607b383140903cf53e2ef22a0d8a161bd1b9e1"
+    },
+    {
+      "source": "pdfs/技术增页（第二册）/3.1 警告和注意事项.pdf",
+      "sha256": "34d9ff6c6a39c6f089c67e12a6361f74195e3a792750681a3883f0d3a56c6562",
+      "size": 376112,
+      "review_status": "unreviewed",
+      "notes": "",
+      "knowledge_base": "kb/技术增页（第二册）/3.1 警告和注意事项.md",
+      "kb_sha256": "07a5d94f2da26143cf5153e96d5f14dea42d9d676847d932f0d74e31d5a9d60f"
+    },
+    {
+      "source": "pdfs/技术增页（第二册）/3.2 前悬架.pdf",
+      "sha256": "47745d8f4a3b9af9a74f33aed8db984091ad98b6e96d7e97b4b5d9772ac5ca66",
+      "size": 2717434,
+      "review_status": "unreviewed",
+      "notes": "",
+      "knowledge_base": "kb/技术增页（第二册）/3.2 前悬架.md",
+      "kb_sha256": "3e58e3cd82297496b5f76a85e590645c5075b165bd898e541e766fecb1cde91a"
+    },
+    {
+      "source": "pdfs/技术增页（第二册）/3.3 四轮定位.pdf",
+      "sha256": "cbf4520961859c3327aab5a1c69391b9c10f1688b6abb53a125beb1eefb9d5b3",
+      "size": 175841,
+      "review_status": "unreviewed",
+      "notes": "",
+      "knowledge_base": "kb/技术增页（第二册）/3.3 四轮定位.md",
+      "kb_sha256": "bf783e0fb9b6803abfb5d890d474ef128ea96b3f49d2e465647b1fa4598dc38d"
+    },
+    {
+      "source": "pdfs/技术增页（第二册）/3.4 前制动.pdf",
+      "sha256": "d3fa8e77df394d7c3e7978c52f9ba5b3759f34440738b3666fa8fb804780d880",
+      "size": 3795284,
+      "review_status": "unreviewed",
+      "notes": "",
+      "knowledge_base": "kb/技术增页（第二册）/3.4 前制动.md",
+      "kb_sha256": "e98b7d3ccd6b0d8b83edd3763bdb28b4c9a96d6887951eef048f8231b81769e9"
+    },
+    {
+      "source": "pdfs/技术增页（第二册）/3.5 液压制动系统.pdf",
+      "sha256": "c54f12f2ef1fde67094ce806a68ace6247780501d4f9a385b49ba6be6ed25fa8",
+      "size": 1572027,
+      "review_status": "unreviewed",
+      "notes": "",
+      "knowledge_base": "kb/技术增页（第二册）/3.5 液压制动系统.md",
+      "kb_sha256": "130bd0204bb8c79e45a37773b2368b21879e470fd16ce89a7546583acaa6b8fe"
+    },
+    {
+      "source": "pdfs/技术增页（第二册）/3.6 电子稳定性控制系统.pdf",
+      "sha256": "6b8e1254170483aa1f856a85f69bd757291cd7ea986a8d152cddd11685a74877",
+      "size": 2449623,
+      "review_status": "unreviewed",
+      "notes": "",
+      "knowledge_base": "kb/技术增页（第二册）/3.6 电子稳定性控制系统.md",
+      "kb_sha256": "d1b9daf4a0373c8b709df8b01aeb17148525485c934e6d736ab65e2dc856c0a9"
+    },
+    {
+      "source": "pdfs/技术增页（第二册）/3.7 电动助力转向系统.pdf",
+      "sha256": "abfabfc7fe49f7394fe6375dfa4db3f35101cc177261aee8d21cbab600580cd5",
+      "size": 1354025,
+      "review_status": "unreviewed",
+      "notes": "",
+      "knowledge_base": "kb/技术增页（第二册）/3.7 电动助力转向系统.md",
+      "kb_sha256": "3c27067f121a104c8f26a54ae95be70b0b3a14552bb0ffefffaac2170580a44e"
+    },
+    {
+      "source": "pdfs/技术增页（第五册）/1.0 目录.pdf",
+      "sha256": "909d1d9eac8f842be5f1da7cabfedd5d481a4e0db193e58adf09965b6fe0f5d2",
+      "size": 584518,
+      "review_status": "unreviewed",
+      "notes": "",
+      "knowledge_base": "kb/技术增页（第五册）/1.0 目录.md",
+      "kb_sha256": "01755e62476e3c9b3e8eee16c6db8d65dc0b231633413df689477c25c7a6485d"
+    },
+    {
+      "source": "pdfs/技术增页（第五册）/1.1 增页说明.pdf",
+      "sha256": "9b31e321c7ee5f07ce830cd6da0f802dfea2b39d7a6c514b98a07d2ffb0619cb",
+      "size": 2415950,
+      "review_status": "unreviewed",
+      "notes": "",
+      "knowledge_base": "kb/技术增页（第五册）/1.1 增页说明.md",
+      "kb_sha256": "b1ee047c8fffb59b152c0e6ba68e79f7234ff18b7295c93d072a5196bf366d52"
+    },
+    {
+      "source": "pdfs/技术增页（第五册）/2.1 倒车雷达控制单元.pdf",
+      "sha256": "8ad04620eb4ee7252573790386b2f36fa695cf450d5271ef1486648f089d2796",
+      "size": 2237313,
+      "review_status": "unreviewed",
+      "notes": "",
+      "knowledge_base": "kb/技术增页（第五册）/2.1 倒车雷达控制单元.md",
+      "kb_sha256": "7e73a04d6a56f72954c2af6aa55a3cfd81141d03842ac29adcc2652a3ca16636"
+    },
+    {
+      "source": "pdfs/技术增页（第五册）/2.10 内部照明系统.pdf",
+      "sha256": "a35c7d4cdb70cd71184f9b1443ce35edaee1456f10c909186dfb9f0df49a5eaa",
+      "size": 642571,
+      "review_status": "unreviewed",
+      "notes": "",
+      "knowledge_base": "kb/技术增页（第五册）/2.10 内部照明系统.md",
+      "kb_sha256": "876f481bfaa9a500bb6d32d7f37647215ec2692e886c5521f633a109a0db6e9d"
+    },
+    {
+      "source": "pdfs/技术增页（第五册）/2.11 后视镜系统.pdf",
+      "sha256": "edf968b5de2e858d94d2809b18cf119b14af173a5777be9f5ae5ff75419931bc",
+      "size": 617336,
+      "review_status": "unreviewed",
+      "notes": "",
+      "knowledge_base": "kb/技术增页（第五册）/2.11 后视镜系统.md",
+      "kb_sha256": "d6cceeb67a8b1a97c739ba58f951d86ab02ec4b56bdc8995c9930267b18687e4"
+    },
+    {
+      "source": "pdfs/技术增页（第五册）/2.12 刮水器清洗系统.pdf",
+      "sha256": "80156dfecbc7b71aabc07df558875408278639616df38ea05c5f8413de550e8a",
+      "size": 745371,
+      "review_status": "unreviewed",
+      "notes": "",
+      "knowledge_base": "kb/技术增页（第五册）/2.12 刮水器清洗系统.md",
+      "kb_sha256": "ec4b74d688e08968279dd4963be8306261f6a3de6f517785122823afa07f44ca"
+    },
+    {
+      "source": "pdfs/技术增页（第五册）/2.13 电动天窗系统.pdf",
+      "sha256": "424fb004b42e078d98ea3a8704f6f79b5a76ba618a20eb7c5788af2ecc5a0b62",
+      "size": 2238279,
+      "review_status": "unreviewed",
+      "notes": "",
+      "knowledge_base": "kb/技术增页（第五册）/2.13 电动天窗系统.md",
+      "kb_sha256": "00e891b972e8310bba2fb00856b0564fca596cb9732e1f932dd5d62d85aea786"
+    },
+    {
+      "source": "pdfs/技术增页（第五册）/2.14 门锁系统.pdf",
+      "sha256": "ae9550a6a8a20a55e9da811226a75037ca2e397a2f231e2d82c6abffe08946cf",
+      "size": 1106116,
+      "review_status": "unreviewed",
+      "notes": "",
+      "knowledge_base": "kb/技术增页（第五册）/2.14 门锁系统.md",
+      "kb_sha256": "36d988fec3207f5e69392e5e0e8491ea27e87e0046ea8eb03f145dc467f53390"
+    },
+    {
+      "source": "pdfs/技术增页（第五册）/2.15 除霜系统.pdf",
+      "sha256": "d63439530b0b9650464e5c9d5bbe929140acfc583957017f232bc16c688e6f9e",
+      "size": 2233173,
+      "review_status": "unreviewed",
+      "notes": "",
+      "knowledge_base": "kb/技术增页（第五册）/2.15 除霜系统.md",
+      "kb_sha256": "1aa3410365f12370533bffdc6ac1e44a4b1c383935d166179e06d7cf651c1c2a"
+    },
+    {
+      "source": "pdfs/技术增页（第五册）/2.16 喇叭系统.pdf",
+      "sha256": "f4bdad615bc5ea7fcbe797a1cf8a82aca9643020020f67f2ae963cee7007248e",
+      "size": 1278168,
+      "review_status": "unreviewed",
+      "notes": "",
+      "knowledge_base": "kb/技术增页（第五册）/2.16 喇叭系统.md",
+      "kb_sha256": "c0f597779ad492d1f786d71bc6f7be62a2d465d386c1fbc14c6dbd9d394ea83e"
+    },
+    {
+      "source": "pdfs/技术增页（第五册）/2.17 辅助电源系统.pdf",
+      "sha256": "4d1b3e4d7258f8c35bca1878bc43aafc0e0ce8c6a885ccb9c5cc57fe1f0ca550",
+      "size": 1924763,
+      "review_status": "unreviewed",
+      "notes": "",
+      "knowledge_base": "kb/技术增页（第五册）/2.17 辅助电源系统.md",
+      "kb_sha256": "066351c0e400d20bcce80d201ff43506525caa19095b1e54aa3a54bce737939d"
+    },
+    {
+      "source": "pdfs/技术增页（第五册）/2.18 定速巡航系统.pdf",
+      "sha256": "dea23cd81d6f21d15426a9c4d333a773e32c53e84ea188f55918f1a6eb735686",
+      "size": 1210948,
+      "review_status": "unreviewed",
+      "notes": "",
+      "knowledge_base": "kb/技术增页（第五册）/2.18 定速巡航系统.md",
+      "kb_sha256": "0be01491cae4b223673d7fdc0840d7c268c6e21e8f2ab9104849b9a522696f51"
+    },
+    {
+      "source": "pdfs/技术增页（第五册）/2.2 驾驶员状态监测ECU.pdf",
+      "sha256": "730848a57d2e0f4a1799bf39d52fcd888befb75d5d95d56541cb097c39298c16",
+      "size": 2094219,
+      "review_status": "unreviewed",
+      "notes": "",
+      "knowledge_base": "kb/技术增页（第五册）/2.2 驾驶员状态监测ECU.md",
+      "kb_sha256": "57096177901abff78ce900762168e4f12504747c27f2b95528ef825d74db4c02"
+    },
+    {
+      "source": "pdfs/技术增页（第五册）/2.3 车窗玻璃.pdf",
+      "sha256": "a38cad4bad9611d39b3228dc1b7513f4a1f26e11e622f4585445319a977522f3",
+      "size": 3792182,
+      "review_status": "unreviewed",
+      "notes": "",
+      "knowledge_base": "kb/技术增页（第五册）/2.3 车窗玻璃.md",
+      "kb_sha256": "2d856e79b5005dedd4c3316e413d9810a1e1e483cefc5cefe5d381cd0f4f8a5d"
+    },
+    {
+      "source": "pdfs/技术增页（第五册）/2.4 安全气囊控制单元.pdf",
+      "sha256": "b250d049f19253f406ccb70c992827d80d22f2ac2804c2d9a16ffa137439ae72",
+      "size": 2590024,
+      "review_status": "unreviewed",
+      "notes": "",
+      "knowledge_base": "kb/技术增页（第五册）/2.4 安全气囊控制单元.md",
+      "kb_sha256": "2cf57fa486ce760e6e48081395b4269d86e0a5dc6d342f75609520411c355b43"
+    },
+    {
+      "source": "pdfs/技术增页（第五册）/2.5 车道偏移预警系统.pdf",
+      "sha256": "58329980d0f7f7010191bc97f7147eab60fd166b0580fd990fc6d3bb8a1fd48e",
+      "size": 2115644,
+      "review_status": "unreviewed",
+      "notes": "",
+      "knowledge_base": "kb/技术增页（第五册）/2.5 车道偏移预警系统.md",
+      "kb_sha256": "1cd5b7a5477c1f883e4668f4e38dc0ebf2e314bec70f2a0683397b16391d45f3"
+    },
+    {
+      "source": "pdfs/技术增页（第五册）/2.6 前向雷达模块.pdf",
+      "sha256": "f34711e703e89a8f31e95b96c54fb011e4001d58baa5452c86920fd4d4030dea",
+      "size": 654705,
+      "review_status": "unreviewed",
+      "notes": "",
+      "knowledge_base": "kb/技术增页（第五册）/2.6 前向雷达模块.md",
+      "kb_sha256": "8862388dcb6a43fba14911eac2e0335b16cdd69cb927275f1b07988fc5dbf7a3"
+    },
+    {
+      "source": "pdfs/技术增页（第五册）/2.7 盲区监测系统.pdf",
+      "sha256": "f92f731c1fcc58a7ac6cf72fd55b3f4f3bab825e59e0ff26b5982793247a6af0",
+      "size": 2040731,
+      "review_status": "unreviewed",
+      "notes": "",
+      "knowledge_base": "kb/技术增页（第五册）/2.7 盲区监测系统.md",
+      "kb_sha256": "51121dba0a7826e7793699452dba735c66c073e136b0e22322cb5fea7c029c8f"
+    },
+    {
+      "source": "pdfs/技术增页（第五册）/2.8 ETC车载单元.pdf",
+      "sha256": "687df92d156f8da1d9a12b286e8987c0fe6b26adabdd34e7ac7ed0391008afd8",
+      "size": 762381,
+      "review_status": "unreviewed",
+      "notes": "",
+      "knowledge_base": "kb/技术增页（第五册）/2.8 ETC车载单元.md",
+      "kb_sha256": "25dc0a30630ba9c89fa96638cf6709948a70e94cf9c07beb235b425dde1e6a65"
+    },
+    {
+      "source": "pdfs/技术增页（第五册）/2.9 外部照明系统.pdf",
+      "sha256": "c39cb933778d6a42c33e72a1230323cae106245c25a1f85de9b18f60f3b258b4",
+      "size": 1454648,
+      "review_status": "unreviewed",
+      "notes": "",
+      "knowledge_base": "kb/技术增页（第五册）/2.9 外部照明系统.md",
+      "kb_sha256": "5d1f199534f0a32599ccdb2a2b2599a7e6934ff02947708a84257cac228174ed"
+    },
+    {
+      "source": "pdfs/技术增页（第四册）/1.0 目录.pdf",
+      "sha256": "79a41841bc3d92fd0710e4653509fc64db649ebe62f861c53738b967b70ed9ba",
+      "size": 546393,
+      "review_status": "unreviewed",
+      "notes": "",
+      "knowledge_base": "kb/技术增页（第四册）/1.0 目录.md",
+      "kb_sha256": "b541a31e10beb0d2c6a6a2b54e9cc46b94e5debd2adca4745b860c01f9de07aa"
+    },
+    {
+      "source": "pdfs/技术增页（第四册）/1.1 增页说明.pdf",
+      "sha256": "c757468b315fbceb1ca881f1e48602d21b735778b8794d79e40954b53c634117",
+      "size": 2367814,
+      "review_status": "unreviewed",
+      "notes": "",
+      "knowledge_base": "kb/技术增页（第四册）/1.1 增页说明.md",
+      "kb_sha256": "774b82de0933eccd031beeb3bb7630b0cfce6407ea24501f14e321005a0ab666"
+    },
+    {
+      "source": "pdfs/技术增页（第四册）/2.1 音响控制单元（AVNT主机）.pdf",
+      "sha256": "9e65b78854831cc7b288faea787fdb4b805e8d8a1c06cdceda65bf205ff5d124",
+      "size": 2966491,
+      "review_status": "unreviewed",
+      "notes": "",
+      "knowledge_base": "kb/技术增页（第四册）/2.1 音响控制单元（AVNT主机）.md",
+      "kb_sha256": "e8ec87d00f2ae56d515f69f9734b6245c8a5d6d2df10c0077ef0380bc51ef1ce"
+    },
+    {
+      "source": "pdfs/技术增页（第四册）/2.10 智能车身控制系统.pdf",
+      "sha256": "e257a0276c4eaa0b47f7754a01fc45d836df3cc36eb8186f62e2499866fc6099",
+      "size": 3460161,
+      "review_status": "unreviewed",
+      "notes": "",
+      "knowledge_base": "kb/技术增页（第四册）/2.10 智能车身控制系统.md",
+      "kb_sha256": "0b46230895a1a7dcd6b1e761c0ade07915edaa289228c9b6bc31a8d22aaa6944"
+    },
+    {
+      "source": "pdfs/技术增页（第四册）/2.11 网关控制单元.pdf",
+      "sha256": "7d073eab760472361da8038e48a648098af8fb646c5b78c5ef856012827bcd47",
+      "size": 3158792,
+      "review_status": "unreviewed",
+      "notes": "",
+      "knowledge_base": "kb/技术增页（第四册）/2.11 网关控制单元.md",
+      "kb_sha256": "9c216de6cdc1f57fc798c63272aae024829dbac2ae92331fa23984e8563778e5"
+    },
+    {
+      "source": "pdfs/技术增页（第四册）/2.2 音响控制单元（AV主机）.pdf",
+      "sha256": "a93b744cd834a85c1b0741b3fb252900a03b59d852e3ac0ad682827227e578d6",
+      "size": 1363736,
+      "review_status": "unreviewed",
+      "notes": "",
+      "knowledge_base": "kb/技术增页（第四册）/2.2 音响控制单元（AV主机）.md",
+      "kb_sha256": "d6d99a9721ab9f26f99ab1f5720cd499b82276e0a079e7ae70ba54363f872146"
+    },
+    {
+      "source": "pdfs/技术增页（第四册）/2.3 驾驶员信息系统.pdf",
+      "sha256": "5e4ca0e3a7e4ab2d27a4ec3344c1c3bb0d262d6dde80111c5c4dfacca73c14a8",
+      "size": 2728621,
+      "review_status": "unreviewed",
+      "notes": "",
+      "knowledge_base": "kb/技术增页（第四册）/2.3 驾驶员信息系统.md",
+      "kb_sha256": "e5db1072873718b349e10a8e10983089248211ec3696e7f1cbd7315d4e716589"
+    },
+    {
+      "source": "pdfs/技术增页（第四册）/2.4 手机无线充电系统.pdf",
+      "sha256": "f1f17b522cee3a0e32991175f95fa17b9224a6ca50ad8446e1fcd1b28d30034f",
+      "size": 5666982,
+      "review_status": "unreviewed",
+      "notes": "",
+      "knowledge_base": "kb/技术增页（第四册）/2.4 手机无线充电系统.md",
+      "kb_sha256": "f09c9653336240dd630729978f0c80a906e972b17e0bf385c5720ccec8fc5def"
+    },
+    {
+      "source": "pdfs/技术增页（第四册）/2.5 T-BOX控制单元.pdf",
+      "sha256": "35a811403cdfe2882c3af15f8e3b1f3e4e5617d5093a9caccb0478af17cc979e",
+      "size": 2139762,
+      "review_status": "unreviewed",
+      "notes": "",
+      "knowledge_base": "kb/技术增页（第四册）/2.5 T-BOX控制单元.md",
+      "kb_sha256": "89c3fa0df542e6a83fca1d6b6b80d13edc3ea4e36f2d876fe667ed9e4c8ae67c"
+    },
+    {
+      "source": "pdfs/技术增页（第四册）/2.6 全景泊车系统.pdf",
+      "sha256": "57e59cacb7c42acea156bf8ee254c2b122463ea884e74ebabf29dad80b91f7c0",
+      "size": 2287568,
+      "review_status": "unreviewed",
+      "notes": "",
+      "knowledge_base": "kb/技术增页（第四册）/2.6 全景泊车系统.md",
+      "kb_sha256": "49aa6be27859d41e22d0340e6d2bdb73718f53b284b3b4397a1ac6e0e176fb7a"
+    },
+    {
+      "source": "pdfs/技术增页（第四册）/2.7 座椅记忆系统.pdf",
+      "sha256": "5447977c808ae6d6059d3b466997fcab4d46e77d6c46dad8ca816d66534370f1",
+      "size": 2865896,
+      "review_status": "unreviewed",
+      "notes": "",
+      "knowledge_base": "kb/技术增页（第四册）/2.7 座椅记忆系统.md",
+      "kb_sha256": "1b5a4e7c0dff3c074d21d7d7b7ae67b6b3329ef947823139d07b59c2ebc8a701"
+    },
+    {
+      "source": "pdfs/技术增页（第四册）/2.8 电动座椅与加热系统.pdf",
+      "sha256": "273c408bb4bfcdf679f8a66eb9641c1fd5e5f4297ae0cfccdfa2240ea94e535a",
+      "size": 1558968,
+      "review_status": "unreviewed",
+      "notes": "",
+      "knowledge_base": "kb/技术增页（第四册）/2.8 电动座椅与加热系统.md",
+      "kb_sha256": "003786ff4a67b2cffdcdeaa25158a0dcae86fa710823cfabcd8c2a7d17c07585"
+    },
+    {
+      "source": "pdfs/技术增页（第四册）/2.9 智能蓝牙模块.pdf",
+      "sha256": "4834d4b03e6a6d3b877aa50446c4817b2ca7f36146dab1d4a5231d17c98363ec",
+      "size": 4374433,
+      "review_status": "unreviewed",
+      "notes": "",
+      "knowledge_base": "kb/技术增页（第四册）/2.9 智能蓝牙模块.md",
+      "kb_sha256": "574d28afdbbaf9929ff5d336a47b2631a886bea5effc5722c9687854457166fc"
+    },
+    {
+      "source": "pdfs/电路图/00 目录.pdf",
+      "sha256": "36ac5c4dd28e80b0c68a52b15464e93425fe39f3cba7a823afb1a6fb009e3c94",
+      "size": 1731654,
+      "review_status": "unreviewed",
+      "notes": "",
+      "knowledge_base": "kb/电路图/00 目录.md",
+      "kb_sha256": "08af52e15ff62eedb84404ce9ee44250c903e802c9cba09e53d0b3f28751e23d"
+    },
+    {
+      "source": "pdfs/电路图/01 电路图使用说明.pdf",
+      "sha256": "3b9ea015068aff8c6c2a9929ee5166d2ffc9275b8df42e42ad5282324b105b55",
+      "size": 4497375,
+      "review_status": "unreviewed",
+      "notes": "",
+      "knowledge_base": "kb/电路图/01 电路图使用说明.md",
+      "kb_sha256": "e6c5c622b827101c9f6c79634b774d4ac19e191129ea689fd6a6d7fa8a2fa3ae"
+    },
+    {
+      "source": "pdfs/电路图/02 电器盒.pdf",
+      "sha256": "fcf0728e657ea88ce949b6cedb48d819c5c78c750d0ffe5facb5d8c32a844e2d",
+      "size": 4572245,
+      "review_status": "unreviewed",
+      "notes": "",
+      "knowledge_base": "kb/电路图/02 电器盒.md",
+      "kb_sha256": "3eb258f0c685e062e323fcad01e45f8ab4f96af1165d4c7a2a6f7e7bd2a3814f"
+    },
+    {
+      "source": "pdfs/电路图/03 电源电路图.pdf",
+      "sha256": "712d80eeabe47e930ed7532ffc316f1f75d1069b01745715b60f57de14384ec0",
+      "size": 4237482,
+      "review_status": "unreviewed",
+      "notes": "",
+      "knowledge_base": "kb/电路图/03 电源电路图.md",
+      "kb_sha256": "b76b1a5b05e65a08197b903dd84ad1b31f45c51ecf27539a66be8bd3cd34c519"
+    },
+    {
+      "source": "pdfs/电路图/04 接地点电路图.pdf",
+      "sha256": "cbde0a0ea3a9f7bbc13591998a8635cbd4fdd1d7256b737bb5a87372b10bb2e8",
+      "size": 2316708,
+      "review_status": "unreviewed",
+      "notes": "",
+      "knowledge_base": "kb/电路图/04 接地点电路图.md",
+      "kb_sha256": "e2acc50b68f8c7a809ded07fe1fe3aaeb0c5132cae8fb6ed709d578b68fbb05b"
+    },
+    {
+      "source": "pdfs/电路图/05 控制单元.pdf",
+      "sha256": "ad8b26eb1608bd7043614663a3bac48ea784a656f10510f61bc4e12a6d61691c",
+      "size": 4187200,
+      "review_status": "unreviewed",
+      "notes": "",
+      "knowledge_base": "kb/电路图/05 控制单元.md",
+      "kb_sha256": "edf4fd40b57fd0430ecb5bff3f10cf4ff4132e596ba4951c7604a79a15118418"
+    },
+    {
+      "source": "pdfs/电路图/06 接地点分布.pdf",
+      "sha256": "722e05d556762c3d50e6f517f7383fbf6d288d35c7e90da32ed8cd02b90583d6",
+      "size": 10358952,
+      "review_status": "unreviewed",
+      "notes": "",
+      "knowledge_base": "kb/电路图/06 接地点分布.md",
+      "kb_sha256": "7801c2b04639cec4bdc16d591360b7da545dc3a2ec60e4b323a5bf8c85ac244a"
+    },
+    {
+      "source": "pdfs/电路图/07 线束插接件分布.pdf",
+      "sha256": "030e752e2598142b642d4b180c8c47439c33ddb635d537f6bc5740a714d56676",
+      "size": 3270436,
+      "review_status": "unreviewed",
+      "notes": "",
+      "knowledge_base": "kb/电路图/07 线束插接件分布.md",
+      "kb_sha256": "c2317b324f54861f1e0f834abd775c1ac2b222dabb17dd9dba71d9b652a3ed77"
+    },
+    {
+      "source": "pdfs/电路图/08 线束插头分布.pdf",
+      "sha256": "6bad1e03377e9ce83a9fae83948c8de3876b8ffff2202267c684499301819ce2",
+      "size": 2755313,
+      "review_status": "unreviewed",
+      "notes": "",
+      "knowledge_base": "kb/电路图/08 线束插头分布.md",
+      "kb_sha256": "8f6db67783e13453fc91087c54f140de8c57bcf5532449bf5c8b2eac724de00a"
+    },
+    {
+      "source": "pdfs/电路图/09 各系统电路图.pdf",
+      "sha256": "8892bcaea64cb74c474ac616b3bebb37be4831de1994cbd8a9f7157e1847b8d1",
+      "size": 42414500,
+      "review_status": "unreviewed",
+      "notes": "",
+      "knowledge_base": "kb/电路图/09 各系统电路图.md",
+      "kb_sha256": "27f69883bf4fa685d691ea01837ccd2728f34cdce384e3aec06c17fc1499b072"
+    }
+  ]
+}

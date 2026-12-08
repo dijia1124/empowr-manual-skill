@@ -1,0 +1,78 @@
+{
+  "schema_version": 1,
+  "id": "base",
+  "version": "0.1.0",
+  "title": "普通版通用手册",
+  "scope": "仅原始 PDF；未编入 Markdown 知识库，适用配置需逐页确认。",
+  "provenance": "用户本地收集的第三方维修手册；未独立验证真实性、完整性或授权。",
+  "archive": {
+    "tag": "base-v0.1.0",
+    "name": "base-pdfs-v0.1.0.zip",
+    "sha256": "df6a6b02bdeda88e975ab272460910066670209e20634234f3c6689ef9421812"
+  },
+  "files": [
+    {
+      "source": "pdfs/2022电路图增补手册.pdf",
+      "sha256": "cc37a44b8a7ae9f72057118a24810852b98d444266a9babb5efc5e202fecad2c",
+      "size": 18998099,
+      "review_status": "unreviewed",
+      "notes": ""
+    },
+    {
+      "source": "pdfs/7WF25A自动变速器.pdf",
+      "sha256": "087b1f858874c77ef1eec661c379b900dfe38847a848812a1dcd2e6b31569461",
+      "size": 15707969,
+      "review_status": "unreviewed",
+      "notes": ""
+    },
+    {
+      "source": "pdfs/保养.pdf",
+      "sha256": "36ae927f6dfb192c048cc5f329ba077003acd4a053bfe2db5520caef3d68e98a",
+      "size": 9082826,
+      "review_status": "unreviewed",
+      "notes": ""
+    },
+    {
+      "source": "pdfs/底盘.pdf",
+      "sha256": "ff488925abdd4bf612bd8e8abb33f45d45bc35290d88b303ba9d50d4fbe122ef",
+      "size": 11386782,
+      "review_status": "unreviewed",
+      "notes": ""
+    },
+    {
+      "source": "pdfs/电器（上）.pdf",
+      "sha256": "75b60d18d68f4ca22bd330488ca2b5f05ef0a9d066ff608ccb021800cc16cb8c",
+      "size": 10671454,
+      "review_status": "unreviewed",
+      "notes": ""
+    },
+    {
+      "source": "pdfs/电器（下）.pdf",
+      "sha256": "92b17a5c998e7ca12e5d4acfa951114de3d417913e1e25583ee657ad376f611e",
+      "size": 8879360,
+      "review_status": "unreviewed",
+      "notes": ""
+    },
+    {
+      "source": "pdfs/电器（中）.pdf",
+      "sha256": "cc00940c2f17758c9337acaa7f41c8d389bba7b679d53e7f8c08b663f8908d0d",
+      "size": 10359170,
+      "review_status": "unreviewed",
+      "notes": ""
+    },
+    {
+      "source": "pdfs/电路图.pdf",
+      "sha256": "d58d86a16ccfa453d911e4618ead4d83719008c63fb335c1763a7916ae83e4dc",
+      "size": 210225781,
+      "review_status": "unreviewed",
+      "notes": ""
+    },
+    {
+      "source": "pdfs/车身、空调、钣金.pdf",
+      "sha256": "d17beff6709f6800a421fd43c7fbec7fb17078a38a5c2d6e9dcc751962ffe381",
+      "size": 29701778,
+      "review_status": "unreviewed",
+      "notes": ""
+    }
+  ]
+}
